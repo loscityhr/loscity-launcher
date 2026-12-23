@@ -1,6 +1,7 @@
 Üdvözöllek a Los City Hungarian Roleplay szerveren!
 
-Megérkezett a launcher v1.0 verziója. A frissítések és hírek mostantól gyorsabban, korlát nélkül érkeznek.
+Megérkezett a launcher v1.1 verziója. Újdonság: Beállítások a jobb felső fogaskerékkel - a launcher automatikusan megkeresi az MTA-t a gépen, és ha nem találja, ott tallózhatod ki a mappáját.
+
 Itt jelennek meg a legfrissebb hírek és közlemények.
 
 Jó játékot!
