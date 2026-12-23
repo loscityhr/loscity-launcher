@@ -1,6 +1,6 @@
 Üdvözöllek a Los City Hungarian Roleplay szerveren!
 
-Megérkezett a launcher v1.2 verziója: mostantól külön menüpontja van a Discordnak, a TikToknak és a YouTube-nak is, egy kattintással megnyílnak a böngészőben. A Weboldal is külön menüpontot kapott, hamarosan érkezik.
+Megérkezett a launcher v1.3 verziója: a Discord, TikTok és YouTube ikonok új, éles és pontos márkaformát kaptak a bal oldali menüben.
 Itt jelennek meg a legfrissebb hírek és közlemények.
 
 Jó játékot!
